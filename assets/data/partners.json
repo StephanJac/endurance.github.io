@@ -1,0 +1,21 @@
+{
+  "bike": [
+    {"name": "Decathlon", "enabled": false, "url": ""},
+    {"name": "Garmin / Tacx", "enabled": false, "url": ""},
+    {"name": "Wahoo", "enabled": false, "url": ""},
+    {"name": "Bike24", "enabled": false, "url": ""}
+  ],
+  "run": [
+    {"name": "Decathlon", "enabled": false, "url": ""},
+    {"name": "Garmin", "enabled": false, "url": ""}
+  ],
+  "swim": [
+    {"name": "Decathlon", "enabled": false, "url": ""},
+    {"name": "Garmin", "enabled": false, "url": ""}
+  ],
+  "software": [
+    {"name": "ROUVY", "enabled": false, "url": ""},
+    {"name": "TrainingPeaks", "enabled": false, "url": ""},
+    {"name": "Make", "enabled": false, "url": ""}
+  ]
+}

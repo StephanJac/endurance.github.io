@@ -1,0 +1,13 @@
+title: Endurance Lab 360
+description: Independent endurance sport, equipment and training data.
+url: "https://endurancelab360.de"
+baseurl: ""
+markdown: kramdown
+destination: dist
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - build_preview.py
+  - dist
+  - .openai
