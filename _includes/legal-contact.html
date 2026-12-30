@@ -1,0 +1,7 @@
+{% assign legal = site.data.legal %}
+{{ legal.operator | escape }}
+{{ legal.street | escape }}
+{{ legal.postal_city | escape }}
+{% if page.lang == 'en' %}{{ legal.country_en | escape }}{% else %}{{ legal.country_de | escape }}{% endif %}
+E-Mail: {% if legal.email contains '@' %}{{ legal.email | escape }}{% else %}{{ legal.email | escape }}{% endif %} {% if legal.phone != "" and legal.phone %}
+{% if page.lang == 'en' %}Phone{% else %}Telefon{% endif %}: {{ legal.phone | escape }}{% endif %}

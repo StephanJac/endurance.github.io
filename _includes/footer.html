@@ -1,0 +1,31 @@
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-content">
+      <div>
+        <a href="{% if page.lang == 'en' %}{{ '/en/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}" class="brand">
+          <img src="{{ '/assets/img/favicon.svg' | relative_url }}" alt="" width="34" height="34">
+          <span>ENDURANCE LAB<em>360</em></span>
+        </a>
+        {% if page.lang == 'en' %}
+          <p>Where endurance meets analytics. · endurancelab360.de</p>
+        {% else %}
+          <p>Ausdauer trifft auf Analytics. · endurancelab360.de</p>
+        {% endif %}
+      </div>
+      {% if page.lang == 'en' %}
+        <nav class="footer-legal" aria-label="Legal information">
+          <a href="{{ '/en/legal-notice/' | relative_url }}">Legal notice</a>
+          <a href="{{ '/en/privacy-policy/' | relative_url }}">Privacy policy</a>
+          <a href="{{ '/en/affiliate-disclosure/' | relative_url }}">Affiliate disclosure</a>
+        </nav>
+      {% else %}
+        <nav class="footer-legal" aria-label="Rechtliche Informationen">
+          <a href="{{ '/impressum/' | relative_url }}">Impressum</a>
+          <a href="{{ '/datenschutz/' | relative_url }}">Datenschutz</a>
+      <!--   <a href="{{ '/affiliate-hinweis/' | relative_url }}">Affiliate-Hinweis</a>--> 
+        </nav>
+      {% endif %}
+    </div>
+    <div class="copyright">© {{ site.time | date: "%Y" }} Endurance Lab 360</div>
+  </div>
+</footer>

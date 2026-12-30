@@ -1,0 +1,28 @@
+---
+layout: default
+---
+<a href="#main" class="skip">{% if page.lang == 'en' %}Skip to content{% else %}Zum Inhalt{% endif %}</a>
+<header class="header">
+  <div class="wrap header-inner">
+    <a class="brand" href="{% if page.lang == 'en' %}{{ '/en/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">
+      <img src="{{ '/assets/img/favicon.svg' | relative_url }}" alt="" width="34" height="34">
+      <span>ENDURANCE LAB<em>360</em></span>
+    </a>
+    <div class="lang" aria-label="{% if page.lang == 'en' %}Language{% else %}Sprache{% endif %}">
+      <a href="{{ page.alt_de | relative_url }}" lang="de" hreflang="de"{% if page.lang == 'de' %} aria-current="page"{% endif %}>DE</a>
+      <a href="{{ page.alt_en | relative_url }}" lang="en" hreflang="en"{% if page.lang == 'en' %} aria-current="page"{% endif %}>EN</a>
+    </div>
+  </div>
+</header>
+<main id="main" class="wrap legal-main">
+  <a class="legal-back" href="{% if page.lang == 'en' %}{{ '/en/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">
+    {% if page.lang == 'en' %}← Back to homepage{% else %}← Zurück zur Startseite{% endif %}
+  </a>
+  <article class="legal-article">
+    <h1>{{ page.title | escape }}</h1>
+    {% if site.data.legal.review_pending %}
+      <p class="legal-review" role="note">{% if page.lang == 'en' %}Draft – do not publish until all placeholders have been completed and the text has been reviewed.{% else %}Entwurf – erst veröffentlichen, wenn alle Platzhalter ergänzt und die Texte geprüft wurden.{% endif %}</p>
+    {% endif %}
+    {{ content }}
+  </article>
+</main>

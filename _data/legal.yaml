@@ -1,0 +1,41 @@
+# Persönliche Daten werden beim Deployment öffentlich. Nur geeignete Angaben eintragen.
+# Erst auf false setzen, wenn ALLE Rechtstexte und die tatsächliche Technik geprüft wurden.
+review_pending: false
+
+operator: "Stephan Jacobs"
+street: "Geistenbecker Feld 17"
+postal_city: "41199 Mönchengladbach"
+country_de: "Deutschland"
+country_en: "Germany"
+email: "info@endurancelab360.de"
+# Wenn vorhanden/erforderlich: weitere direkte Kontaktmöglichkeit
+phone: ""
+# Nur gesetzlich anzugebende Identifikationsnummern, sofern erteilt. Keine private Steuernummer!
+vat_id: ""
+business_id: ""
+# Wenn zutreffend: z. B. Handelsregister, Registernummer und Registergericht.
+register_de: ""
+register_en: ""
+# § 18 Abs. 2 MStV nur bei journalistisch-redaktionell gestalteten Angeboten.
+editorial_responsibility: false
+editorial_name: ""
+editorial_address: ""
+
+# Datenschutz: Tatsächliche Angaben vor Veröffentlichung prüfen und ergänzen.
+updated: "30.12.2026"
+hosting_recipient: "GitHub, Inc., 88 Colin P. Kelly Jr. St., San Francisco, CA 94107, USA"
+hosting_retention_de: "Die Speicherdauer richtet sich nach dem Verarbeitungszweck und den gesetzlichen Aufbewahrungspflichten. GitHub veröffentlicht in seiner allgemeinen Dokumentation keine feste Speicherfrist für die Besucher-IP-Adressen von GitHub Pages."
+hosting_retention_en: "The retention period depends on the processing purpose and applicable legal obligations. GitHub does not specify a fixed retention period for GitHub Pages visitor IP addresses in its general documentation."
+hosting_transfers_de: "Personenbezogene Daten können in den USA und weiteren Ländern verarbeitet werden. GitHub verweist auf EU-Standardvertragsklauseln und das EU-US Data Privacy Framework als Garantien für internationale Datenübermittlungen."
+hosting_transfers_en: "Personal data may be processed in the United States and other countries. GitHub refers to EU standard contractual clauses and the EU-US Data Privacy Framework as safeguards for international data transfers."
+mail_retention_en: "Email enquiries are deleted after processing, unless statutory retention obligations or legitimate reasons require further storage."
+mail_retention_de: "E-Mail-Anfragen werden nach Abschluss der Bearbeitung gelöscht, sofern keine gesetzlichen Aufbewahrungspflichten oder berechtigten Gründe für eine weitere Speicherung bestehen."
+mail_retention_en: "Email enquiries are deleted after processing, unless statutory retention obligations or legitimate reasons require further storage."
+mail_transfers_de: "Die E-Mail-Dienste werden laut STRATO in deutschen Rechenzentren betrieben."
+mail_transfers_en: "According to STRATO, its email services are hosted in German data centres."
+mail_provider: "STRATO GmbH, Otto-Ostrowski-Straße 7, 10249 Berlin, Deutschland"
+dns_provider: "STRATO GmbH"
+# Nur bei tatsächlicher Affiliate-Freischaltung auf true setzen; dann Datenschutz aktualisieren.
+affiliate_active: false
+affiliate_details_de: "wird noch ergänzt (Freigabe ausstehend)"
+affiliate_details_en: "to be completed (after released/approved)"

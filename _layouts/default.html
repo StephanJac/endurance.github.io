@@ -11,10 +11,14 @@
 <link rel="alternate" hreflang="de" href="{{ site.baseurl }}/">
 <link rel="alternate" hreflang="en" href="{{ site.baseurl }}/en/">
 <link rel="stylesheet" href="{{ site.baseurl }}/assets/style.css">
+<link rel="stylesheet" href="{{ '/assets/legal.css' | relative_url }}">
 <link rel="icon" href="{{ site.baseurl }}/assets/img/favicon.svg" type="image/svg+xml">
 </head>
 <body>
 {{ content }}
+
+  {% include footer.html %}
 <script src="{{ site.baseurl }}/assets/app.js" defer></script>
+
 </body>
 </html>
