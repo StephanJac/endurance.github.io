@@ -1,5 +1,7 @@
 title: Endurance Lab 360
-description: Independent endurance sport, equipment and training data.
+description: >-
+  Endurance sports, cycling, running, swimming,
+  triathlon, performance analytics and AI.
 url: "https://endurancelab360.de"
 baseurl: ""
 markdown: kramdown
@@ -14,3 +16,5 @@ exclude:
   - build_preview.py
   - dist
   - .openai
+title: Endurance Lab 360
+author: Stephan Jacobs
