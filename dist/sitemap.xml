@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url>
-<loc>http://localhost:4000/en/affiliate-disclosure/</loc>
+<loc>https://endurancelab360.de/en/affiliate-disclosure/</loc>
 </url>
 <url>
-<loc>http://localhost:4000/affiliate-hinweis/</loc>
+<loc>https://endurancelab360.de/affiliate-hinweis/</loc>
 </url>
 <url>
-<loc>http://localhost:4000/datenschutz/</loc>
+<loc>https://endurancelab360.de/datenschutz/</loc>
 </url>
 <url>
-<loc>http://localhost:4000/impressum/</loc>
+<loc>https://endurancelab360.de/impressum/</loc>
 </url>
 <url>
-<loc>http://localhost:4000/</loc>
+<loc>https://endurancelab360.de/</loc>
 </url>
 <url>
-<loc>http://localhost:4000/en/</loc>
+<loc>https://endurancelab360.de/en/</loc>
 </url>
 <url>
-<loc>http://localhost:4000/en/legal-notice/</loc>
+<loc>https://endurancelab360.de/en/legal-notice/</loc>
 </url>
 <url>
-<loc>http://localhost:4000/en/privacy-policy/</loc>
+<loc>https://endurancelab360.de/en/privacy-policy/</loc>
 </url>
 </urlset>
