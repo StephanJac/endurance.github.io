@@ -4,6 +4,9 @@ url: "https://endurancelab360.de"
 baseurl: ""
 markdown: kramdown
 destination: dist
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
 exclude:
   - Gemfile
   - Gemfile.lock
