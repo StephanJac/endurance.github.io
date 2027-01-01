@@ -4,4 +4,4 @@ simbye:
   enabled: true
   # Standardlink aus Stephans Awin-Screenshot. Bei Bedarf durch neu generierte Deep Links ersetzen.
   url_de: "https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3206717&clickref=endurancelab360_gear_de&ued=https%3A%2F%2Fsimbye.com%2Fde"
-  url_en: "https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3206717&clickref=endurancelab360_gear_de&ued=https%3A%2F%2Fsimbye.com%2Fde"
+  url_en: "https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3206717&clickref2=endurancelab360_travel_en&ued=https%3A%2F%2Fsimbye.com%2F"

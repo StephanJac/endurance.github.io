@@ -37,5 +37,5 @@ mail_provider: "STRATO GmbH, Otto-Ostrowski-Straße 7, 10249 Berlin, Deutschland
 dns_provider: "STRATO GmbH"
 # Nur bei tatsächlicher Affiliate-Freischaltung auf true setzen; dann Datenschutz aktualisieren.
 affiliate_active: true
-affiliate_details_de: "wird noch ergänzt (Freigabe ausstehend)"
-affiliate_details_en: "to be completed (after released/approved)"
+affiliate_details_de: ""
+affiliate_details_en: ""
