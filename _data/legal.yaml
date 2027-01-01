@@ -36,6 +36,6 @@ mail_transfers_en: "According to STRATO, its email services are hosted in German
 mail_provider: "STRATO GmbH, Otto-Ostrowski-Straße 7, 10249 Berlin, Deutschland"
 dns_provider: "STRATO GmbH"
 # Nur bei tatsächlicher Affiliate-Freischaltung auf true setzen; dann Datenschutz aktualisieren.
-affiliate_active: false
+affiliate_active: true
 affiliate_details_de: "wird noch ergänzt (Freigabe ausstehend)"
 affiliate_details_en: "to be completed (after released/approved)"

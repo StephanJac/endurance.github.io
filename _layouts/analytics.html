@@ -1,0 +1,22 @@
+---
+layout: default
+---
+<a href="#main" class="skip">{% if page.lang == 'en' %}Skip to content{% else %}Zum Inhalt{% endif %}</a>
+<header class="header"><div class="wrap header-inner">
+  <a href="{% if page.lang == 'en' %}{{ '/en/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}" class="brand"><img src="{{ '/assets/img/favicon.svg' | relative_url }}" alt="" width="34" height="34"><span>ENDURANCE LAB<em>360</em></span></a>
+  <nav class="nav" id="nav" aria-label="{% if page.lang == 'en' %}Main menu{% else %}Hauptmenü{% endif %}">
+  {% if page.lang == 'en' %}
+    <a href="{{ '/en/#training' | relative_url }}">Training Lab</a><a href="{{ '/en/analytics/' | relative_url }}"{% unless page.travel %} aria-current="true"{% endunless %}>Analytics Lab</a><a href="{{ '/en/#gear' | relative_url }}">Gear Lab</a><a href="{{ '/en/travel/' | relative_url }}"{% if page.travel %} aria-current="true"{% endif %}>Travel Lab</a><a href="{{ '/en/#ai' | relative_url }}">AI Lab</a><a href="{{ '/en/#journey' | relative_url }}">My Journey</a>
+  {% else %}
+    <a href="{{ '/#training' | relative_url }}">Training Lab</a><a href="{{ '/analytics/' | relative_url }}"{% unless page.travel %} aria-current="true"{% endunless %}>Analytics Lab</a><a href="{{ '/#gear' | relative_url }}">Gear Lab</a><a href="{{ '/travel/' | relative_url }}"{% if page.travel %} aria-current="true"{% endif %}>Travel Lab</a><a href="{{ '/#ai' | relative_url }}">AI Lab</a><a href="{{ '/#journey' | relative_url }}">My Journey</a>
+  {% endif %}
+  </nav>
+  <div class="lang" aria-label="{% if page.lang == 'en' %}Language{% else %}Sprache{% endif %}">
+    <a href="{{ page.alt_de | relative_url }}" lang="de" hreflang="de"{% if page.lang == 'de' %} aria-current="page"{% endif %}>DE</a>
+    <a href="{{ page.alt_en | relative_url }}" lang="en" hreflang="en"{% if page.lang == 'en' %} aria-current="page"{% endif %}>EN</a>
+  </div>
+  <button class="menu-toggle" aria-label="{% if page.lang == 'en' %}Menu{% else %}Menü{% endif %}" aria-expanded="false" aria-controls="nav">☰</button>
+</div></header>
+<main id="main">
+{{ content }}
+</main>

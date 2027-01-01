@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Begin Jekyll SEO tag v2.9.1 -->
+<title>Triathlon-Zielzeitrechner | Endurance Lab 360</title>
+<meta name="generator" content="Jekyll v4.4.1" />
+<meta property="og:title" content="Triathlon-Zielzeitrechner" />
+<meta name="author" content="Stephan Jacobs" />
+<meta property="og:locale" content="de" />
+<meta name="description" content="Triathlon-Zielzeit aus Schwimmen, Radfahren, Laufen und Wechselzeiten kalkulieren. Mit Sprint-, Standard-, Mittel-, Langdistanz und freien Distanzen." />
+<meta name="twitter:description" property="og:description" content="Triathlon-Zielzeit aus Schwimmen, Radfahren, Laufen und Wechselzeiten kalkulieren. Mit Sprint-, Standard-, Mittel-, Langdistanz und freien Distanzen." />
+<link rel="canonical" href="http://localhost:4000/analytics/triathlon-zielzeitrechner/" />
+<meta property="og:url" content="http://localhost:4000/analytics/triathlon-zielzeitrechner/" />
+<meta property="og:site_name" content="Endurance Lab 360" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Triathlon-Zielzeitrechner" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","author":{"@type":"Person","name":"Stephan Jacobs"},"description":"Triathlon-Zielzeit aus Schwimmen, Radfahren, Laufen und Wechselzeiten kalkulieren. Mit Sprint-, Standard-, Mittel-, Langdistanz und freien Distanzen.","headline":"Triathlon-Zielzeitrechner","url":"http://localhost:4000/analytics/triathlon-zielzeitrechner/"}</script>
+<!-- End Jekyll SEO tag -->
+
+<meta name="theme-color" content="#111a24">
+<meta name="partner-data" content="/assets/data/partners.json">
+
+<link rel="alternate" hreflang="de" href="http://localhost:4000/analytics/triathlon-zielzeitrechner/">
+<link rel="alternate" hreflang="en" href="http://localhost:4000/en/analytics/triathlon-finish-time-calculator/">
+
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/legal.css">
+<link rel="stylesheet" href="/assets/travel.css">
+
+<link rel="stylesheet" href="/assets/analytics.css">
+<script src="/assets/analytics.js" defer></script>
+
+
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a href="#main" class="skip">Zum Inhalt</a>
+<header class="header"><div class="wrap header-inner">
+  <a href="/" class="brand"><img src="/assets/img/favicon.svg" alt="" width="34" height="34"><span>ENDURANCE LAB<em>360</em></span></a>
+  <nav class="nav" id="nav" aria-label="Hauptmenü">
+  
+    <a href="/#training">Training Lab</a><a href="/analytics/" aria-current="true">Analytics Lab</a><a href="/#gear">Gear Lab</a><a href="/travel/">Travel Lab</a><a href="/#ai">AI Lab</a><a href="/#journey">My Journey</a>
+  
+  </nav>
+  <div class="lang" aria-label="Sprache">
+    <a href="/analytics/triathlon-zielzeitrechner/" lang="de" hreflang="de" aria-current="page">DE</a>
+    <a href="/en/analytics/triathlon-finish-time-calculator/" lang="en" hreflang="en">EN</a>
+  </div>
+  <button class="menu-toggle" aria-label="Menü" aria-expanded="false" aria-controls="nav">☰</button>
+</div></header>
+<main id="main">
+<section class="lab-tool-heading"><div class="wrap"><a class="lab-back" href="/analytics/">← Alle Rechner</a><div class="eyebrow">ANALYTICS LAB · TRIATHLON</div><h1>Triathlon-Zielzeitrechner</h1><p>Kombiniere Schwimm-Pace, Radgeschwindigkeit, Lauf-Pace und beide Wechselzeiten zu einer rechnerischen Gesamtzeit.</p></div></section>
+<div class="wrap lab-tool-body"><form class="lab-calculator" data-calculator="triathlon" data-lang="de" novalidate><h2>Deine Eingaben</h2><p class="lab-sub">Ändere die Beispielwerte – das Ergebnis aktualisiert sich automatisch.</p><div class="lab-form-grid"><div class="lab-field full"><label for="preset">Distanz-Vorlage</label><select id="preset" name="preset"><option value="sprint">Sprint – 750 m / 20 km / 5 km</option><option value="standard" selected>Olympisch – 1,5 / 40 / 10 km</option><option value="middle">Mitteldistanz – 1,9 / 90 / 21,1 km</option><option value="long">Langdistanz – 3,8 / 180 / 42,195 km</option><option value="custom">Eigene Distanzen</option></select></div><div class="lab-field full"><label for="swimDistance">Schwimmen (m)</label><input id="swimDistance" name="swimDistance" type="number" value="1500" min="10" max="100000" step="1" required inputmode="decimal" data-distance></div><fieldset class="lab-fieldset"><legend>Schwimm-Pace pro 100 m</legend><div class="lab-time-grid two"><div class="lab-field"><label for="swimMin">Minuten</label><input id="swimMin" name="swimMin" type="number" value="2" min="0" max="59" step="1" required inputmode="decimal"></div><div class="lab-field"><label for="swimSec">Sekunden</label><input id="swimSec" name="swimSec" type="number" value="0" min="0" max="59" step="1" required inputmode="decimal"></div></div></fieldset><div class="lab-field"><label for="bikeDistance">Radstrecke (km)</label><input id="bikeDistance" name="bikeDistance" type="number" value="40" min="0.1" max="500" step="0.1" required inputmode="decimal" data-distance></div><div class="lab-field"><label for="bikeSpeed">Ø Radgeschwindigkeit (km/h)</label><input id="bikeSpeed" name="bikeSpeed" type="number" value="30" min="1" max="100" step="0.1" required inputmode="decimal"></div><div class="lab-field full"><label for="runDistance">Laufstrecke (km)</label><input id="runDistance" name="runDistance" type="number" value="10" min="0.1" max="300" step="0.001" required inputmode="decimal" data-distance></div><fieldset class="lab-fieldset"><legend>Lauf-Pace pro km</legend><div class="lab-time-grid two"><div class="lab-field"><label for="runMin">Minuten</label><input id="runMin" name="runMin" type="number" value="6" min="0" max="59" step="1" required inputmode="decimal"></div><div class="lab-field"><label for="runSec">Sekunden</label><input id="runSec" name="runSec" type="number" value="0" min="0" max="59" step="1" required inputmode="decimal"></div></div></fieldset><div class="lab-field"><label for="t1">Wechsel T1 (min)</label><input id="t1" name="t1" type="number" value="3" min="0" max="180" step="0.1" required inputmode="decimal"></div><div class="lab-field"><label for="t2">Wechsel T2 (min)</label><input id="t2" name="t2" type="number" value="2" min="0" max="180" step="0.1" required inputmode="decimal"></div></div><p class="lab-status" data-message hidden role="status"></p><div class="lab-result" aria-live="polite" aria-atomic="true"><div class="lab-result-label">Rechnerische Gesamtzeit</div><div class="lab-number"><strong data-output="main">—</strong><span class="unit">h:min:s</span></div><div class="lab-splits" data-splits hidden aria-hidden="true"><span class="split-swim"></span><span class="split-t1"></span><span class="split-bike"></span><span class="split-t2"></span><span class="split-run"></span></div><table class="lab-data-table"><thead><tr><th scope="col">Abschnitt</th><th scope="col">Zeit</th></tr></thead><tbody><tr><td><span class="lab-zone-dot" style="background:#62cbd4"></span>Schwimmen</td><td data-output="part0">—</td></tr><tr><td><span class="lab-zone-dot" style="background:#84949d"></span>T1</td><td data-output="part1">—</td></tr><tr><td><span class="lab-zone-dot" style="background:#c6f452"></span>Radfahren</td><td data-output="part2">—</td></tr><tr><td><span class="lab-zone-dot" style="background:#84949d"></span>T2</td><td data-output="part3">—</td></tr><tr><td><span class="lab-zone-dot" style="background:#f8ac70"></span>Laufen</td><td data-output="part4">—</td></tr></tbody></table></div><div class="lab-actions"><p>Beispielwerte. Berechnung lokal im Browser, ohne Speicherung oder Übertragung durch den Rechner.</p><button class="lab-reset" type="reset">Zurücksetzen</button></div><noscript><p>Bitte aktiviere JavaScript für den interaktiven Rechner.</p></noscript></form><aside class="lab-side"><section class="lab-info"><h2>So wird gerechnet</h2><p>Jede Disziplin wird aus ihrer Distanz und Pace bzw. Geschwindigkeit berechnet. Die Wechselzeiten werden addiert.</p><div class="lab-formula">Gesamt = Schwimmen + T1 + Rad + T2 + Lauf</div><h3>Rechenbeispiel</h3><p>30 min Schwimmen + 3 min T1 + 1:20 h Rad + 2 min T2 + 1 h Laufen = 2:55 h.</p><p>Sprint-/Standarddistanzen: <a href="https://triathlon.org/talk-like-a-triathlete">World Triathlon</a>.</p></section><section class="lab-info"><h2>Einordnung</h2><p>Das Ergebnis ist ein Szenario, keine Vorhersage. Wetter, Streckenprofil, Ermüdung und Wettkampfsituation sind nicht modelliert. Distanzen beim Veranstalter prüfen; Vorlagen lassen sich anpassen.</p></section></aside></div>
+<section class="wrap lab-related"><h2>Weitere Rechner</h2><div class="lab-grid"><article class="lab-card"><span class="lab-icon" aria-hidden="true">/100m</span><div class="tag">SCHWIMMEN</div><h3>Schwimm-Pace-Rechner</h3><p>Ermittle die durchschnittliche Zeit pro 100 Meter aus deiner Schwimmdistanz und Zeit.</p><a class="lab-card-link" href="/analytics/schwimm-pace-rechner/">Rechner öffnen <span aria-hidden="true">→</span></a></article><article class="lab-card"><span class="lab-icon" aria-hidden="true"> /km</span><div class="tag">LAUFEN</div><h3>Lauf-Pace-Rechner</h3><p>Berechne deine durchschnittliche Pace und Geschwindigkeit aus Distanz und Zeit.</p><a class="lab-card-link" href="/analytics/lauf-pace-rechner/">Rechner öffnen <span aria-hidden="true">→</span></a></article><article class="lab-card"><span class="lab-icon" aria-hidden="true">W</span><div class="tag">RENNRAD</div><h3>FTP-Rechner</h3><p>Schätze deine funktionelle Schwellenleistung aus einer vorhandenen 20-Minuten-Leistung.</p><a class="lab-card-link" href="/analytics/ftp-rechner/">Rechner öffnen <span aria-hidden="true">→</span></a></article></div></section>
+
+</main>
+
+
+  <footer class="footer">
+  <div class="wrap">
+    <div class="footer-content">
+      <div>
+        <a href="/" class="brand">
+          <img src="/assets/img/favicon.svg" alt="" width="34" height="34">
+          <span>ENDURANCE LAB<em>360</em></span>
+        </a>
+        
+          <p>Ausdauer trifft auf Analytics. · endurancelab360.de</p>
+        
+      </div>
+      
+        <nav class="footer-legal" aria-label="Rechtliche Informationen">
+          <a href="/impressum/">Impressum</a>
+          <a href="/datenschutz/">Datenschutz</a>
+        <a href="/affiliate-hinweis/">Affiliate-Hinweis</a>
+        </nav>
+      
+    </div>
+    <div class="copyright">© 2027 Endurance Lab 360</div>
+  </div>
+</footer>
+
+<script src="/assets/app.js" defer></script>
+
+</body>
+</html>

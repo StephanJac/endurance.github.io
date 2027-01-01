@@ -1,0 +1,16 @@
+<div class="lab-cta">
+  <div>
+    <div class="eyebrow">{% if page.lang == 'en' %}MINIGAME{% else %}MINISPIEL{% endif %}</div>
+    <h3>Pace Pilot 3D</h3>
+    {% if page.lang == 'en' %}
+      <p>Ride a 3D road bike and hold virtual power in the target zone for six sectors.</p>
+    {% else %}
+      <p>Fahre mit dem 3D-Rennrad durch sechs Sektoren und bleibe im virtuellen Zielbereich.</p>
+    {% endif %}
+  </div>
+  {% if page.lang == 'en' %}
+    <a class="btn" href="{{ '/en/analytics/pace-pilot/' | relative_url }}">Play now →</a>
+  {% else %}
+    <a class="btn" href="{{ '/analytics/pace-pilot/' | relative_url }}">Jetzt spielen →</a>
+  {% endif %}
+</div>

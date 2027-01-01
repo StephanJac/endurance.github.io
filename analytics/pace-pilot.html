@@ -1,0 +1,102 @@
+---
+layout: analytics
+analytics: true
+pace_pilot: true
+lang: de
+title: Pace Pilot 3D – Watt-Challenge
+description: Spiele Pace Pilot, das kostenlose 3D-Rennrad-Minigame von Endurance Lab
+  360. Halte die virtuelle Leistung im Zielbereich und sammle Punkte.
+permalink: /analytics/pace-pilot/
+alt_de: /analytics/pace-pilot/
+alt_en: /en/analytics/pace-pilot/
+---
+
+<div class="wrap pp-shell">
+  <a class="pp-back" href="{{ '/analytics/' | relative_url }}">← Zurück zum Analytics Lab</a>
+  <div class="pp-intro">
+    <div><div class="eyebrow">ANALYTICS LAB · MINISPIEL</div>
+    <h1>Pace <span>Pilot 3D.</span></h1>
+    <p>Halte die virtuelle Leistung im Zielbereich, auch wenn sich Streckenprofil und Zielwert ändern. Wie nah kommst du an 100 % Zeit im Zielbereich?</p></div>
+    <div class="pp-guide"><strong>60 Sekunden. 6 Sektoren.</strong>Regle die virtuelle Leistung mit + / − oder ziehe den Schieberegler. Jeder Abschnitt stellt dich vor einen neuen Zielwert.</div>
+  </div>
+  <section class="pp-game" data-pace-pilot data-lang="de" tabindex="0" aria-label="Pace-Pilot-Spiel">
+    <div class="pp-toolbar">
+      <label class="pp-mode" for="pp-mode">Spielmodus<select id="pp-mode" data-pp="mode">
+         <option value="classic">Klassisch (±20 W)</option><option value="precision">Präzision (±10 W)</option>
+      </select></label>
+      <div class="pp-control">
+        <button type="button" class="pp-button primary" data-pp="start">Runde starten</button>
+        <button type="button" class="pp-button" data-pp="pause" disabled>Pause</button>
+        <button type="button" class="pp-button" data-pp="restart">Zurücksetzen</button>
+      </div>
+    </div>
+    <div class="pp-metrics">
+      <div class="pp-metric"><span class="pp-label">Verbleibend</span><div class="pp-numeric" data-pp="clock">1:00</div></div>
+      <div class="pp-metric"><span class="pp-label">Punkte</span><div class="pp-numeric lime" data-pp="score">0</div></div>
+      <div class="pp-metric"><span class="pp-label">Zeit im Ziel</span><div class="pp-numeric" data-pp="accuracy">0%</div></div>
+    </div>
+    <div class="pp-body">
+      <section class="pp-scene-wrap" aria-label="3D-Rennradstrecke">
+        <div class="pp-scene-top"><strong>3D-Strecke</strong><span data-pp="grade">Virtuelle Steigung: +2 %</span></div>
+        <canvas data-pp="scene" class="pp-scene" width="1000" height="560" aria-hidden="true"></canvas>
+        <p data-pp="scene-fallback" class="pp-3d-fallback" hidden>3D ist auf diesem Gerät nicht verfügbar. Du kannst weiterhin über die Leistungssteuerung und das Streckenprofil spielen.</p>
+      </section>
+      <section class="pp-panel" aria-label="Virtuelle Strecke">
+        <div class="pp-stage-head"><span class="pp-label">Aktueller Sektor</span><span class="pp-label" data-pp="sector-count">1 / 6</span></div>
+        <div class="pp-sector" data-pp="sector-name">Einrollen</div>
+        <div class="pp-sector-meta"><span>Sektorwechsel in <strong data-pp="sector-seconds">0:10</strong></span><span>Virtueller Gelände-Effekt <strong data-pp="load">0 W</strong></span></div>
+        <div class="pp-route"><canvas data-pp="route" width="640" height="170" aria-hidden="true"></canvas></div>
+        <ol class="pp-sector-list" aria-label="Streckenabschnitte"><li data-sector="0">Einrollen</li><li data-sector="1">Anstieg</li><li data-sector="2">Gegenwind</li><li data-sector="3">Abfahrt</li><li data-sector="4">Rampe</li><li data-sector="5">Zielgerade</li></ol>
+        <progress class="pp-progress" data-pp="progress" value="0" max="60" aria-label="Rundenfortschritt"></progress>
+        <p class="pp-next" data-pp="next">Nächster Sektor: Anstieg · 220 W</p>
+      </section>
+      <section class="pp-panel" aria-label="Virtuelle Leistung steuern">
+        <div class="pp-power-row">
+          <div><span class="pp-label">Aktuelle Leistung</span><div class="pp-watts"><span data-pp="actual">170</span> <small>W</small></div></div>
+          <div><span class="pp-label">Ziel</span><div class="pp-target"><span data-pp="target">170</span> W</div></div>
+        </div>
+        <div class="pp-gauge" role="meter" aria-label="Virtuelle Leistung" aria-valuemin="0" aria-valuemax="360" aria-valuenow="170" data-pp="gauge">
+          <div class="pp-zone-band" data-pp="zone-band" style="left:41.67%;width:11.11%"></div><div class="pp-needle" data-pp="needle" style="left:47.22%"></div>
+        </div>
+        <div class="pp-scale"><span>0 W</span><span>90</span><span>180</span><span>270</span><span>360 W</span></div>
+        <div class="pp-indicator"><span class="pp-status" data-pp="status" data-zone="ready">Bereit</span><span class="pp-band-label">Zielbereich: <strong data-pp="zone-label">150 – 190 W</strong></span></div>
+        <div class="pp-effort-box">
+          <div class="pp-effort-head"><label for="pp-effort">Steuerleistung</label><span data-pp="effort-value">170 W</span></div>
+          <div class="pp-slider">
+            <button type="button" class="pp-button" data-pp="minus" aria-label="Steuerleistung um 10 virtuelle Watt senken">−</button>
+            <input id="pp-effort" data-pp="effort" class="pp-effort" type="range" min="80" max="320" step="5" value="170">
+            <button type="button" class="pp-button" data-pp="plus" aria-label="Steuerleistung um 10 virtuelle Watt erhöhen">+</button>
+          </div>
+          <p class="pp-keyboard">Tastatur im Spielfeld: Pfeile / + / −, Leertaste = Pause.</p>
+        </div>
+      </section>
+    </div>
+    <div class="pp-summary">
+      <span>Bestwert (Modus): <strong data-pp="best">0</strong></span>
+      <span>Längste Serie im Ziel: <strong data-pp="longest">0,0 s</strong></span>
+      <span>Theoretisches Maximum: <strong>6.000</strong></span>
+    </div>
+    <div class="pp-overlay" data-pp="overlay" role="status">
+      <div><strong data-pp="overlay-title">Bereit für die Runde?</strong><p data-pp="overlay-detail">60 Sekunden · 6 virtuelle Sektoren. Starte, wenn du bereit bist.</p></div>
+    </div>
+    <div class="pp-sr" aria-live="polite" data-pp="announce"></div>
+    <noscript><p class="pp-overlay">Aktiviere JavaScript, um Pace Pilot zu spielen.</p></noscript>
+  </section>
+  <div class="pp-bottom">
+    <section class="pp-info">
+      <h2>So spielst du</h2>
+      <ol>
+        <li>Starte die Runde und beobachte den grünen Zielbereich.</li>
+        <li>Passe die Steuerleistung an. Das virtuelle Gelände verändert die angezeigte Leistung und sie reagiert verzögert.</li>
+        <li>Je näher du dem Zielwert bist, desto mehr Punkte sammelst du: maximal 100 pro Sekunde im Zielbereich.</li>
+        <li>Versuche mehr Zeit im Zielbereich zu bleiben als in deiner letzten Runde.</li>
+      </ol>
+    </section>
+    <section class="pp-info">
+      <h2>Spiel statt Leistungstest</h2>
+      <p>Pace Pilot verwendet bewusst vereinfachte, fiktive Strecken- und Leistungswerte. Es ist kein Fitness-Test, keine Trainingsvorgabe und nicht mit deinem echten FTP verbunden.</p>
+      <p>Spielstand und Bestwert bleiben nur für diese Sitzung im Arbeitsspeicher deines Browsers. Es werden keine Spiel- oder Leistungsdaten übertragen oder dauerhaft gespeichert.</p>
+      <p><a href="{{ '/analytics/' | relative_url }}">Zu den echten Analytics-Rechnern →</a></p>
+    </section>
+  </div>
+</div>

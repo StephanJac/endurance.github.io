@@ -1,0 +1,24 @@
+{% assign simbye = site.data.travel.simbye %}
+{% if page.lang == 'en' %}
+  {% assign simbye_url = simbye.url_en %}
+{% else %}
+  {% assign simbye_url = simbye.url_de %}
+{% endif %}
+{% assign simbye_prefix = simbye_url | slice: 0, 31 %}
+{% if simbye.enabled == true and site.data.legal.affiliate_active == true and site.data.legal.review_pending == false and simbye_prefix == 'https://www.awin1.com/cread.php' %}
+  <aside class="travel-ad" aria-label="{% if page.lang == 'en' %}Advertisement{% else %}Werbung{% endif %}">
+    {% if page.lang == 'en' %}
+      <div class="travel-ad-label">Advertisement · Affiliate link</div>
+      <h3>Simbye – stay connected on your travels</h3>
+      <p>Explore travel eSIM plans for your next training camp or race abroad. Check device compatibility, destination coverage, data volume and validity.</p>
+      <a class="btn" href="{{ simbye_url | escape }}" target="_blank" rel="sponsored nofollow noopener noreferrer">Explore eSIM plans ↗</a>
+      <p class="travel-disclosure">Endurance Lab 360 may receive a commission on qualifying purchases via this link. <a href="{{ '/en/privacy-policy/' | relative_url }}">Privacy information</a>.</p>
+    {% else %}
+      <div class="travel-ad-label">Werbung · Affiliate-Link</div>
+      <h3>Simbye – auf Reisen verbunden bleiben</h3>
+      <p>Entdecke Reise-eSIM-Tarife für dein nächstes Trainingslager oder deinen Wettkampf im Ausland. Prüfe Gerätekompatibilität, Netzabdeckung, Datenvolumen und Gültigkeit.</p>
+      <a class="btn" href="{{ simbye_url | escape }}" target="_blank" rel="sponsored nofollow noopener noreferrer">eSIM-Tarife entdecken ↗</a>
+      <p class="travel-disclosure">Bei einem qualifizierten Kauf über diesen Link kann Endurance Lab 360 eine Provision erhalten. <a href="{{ '/datenschutz/' | relative_url }}">Datenschutzhinweise</a>.</p>
+    {% endif %}
+  </aside>
+{% endif %}

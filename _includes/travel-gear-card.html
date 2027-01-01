@@ -1,0 +1,16 @@
+<div class="travel-teaser">
+  <div>
+    {% if page.lang == 'en' %}
+      <div class="tag">Travel &amp; connectivity</div>
+      <h3>Ready for your next training camp?</h3>
+      <p>Prepare for racing abroad, plan your gear and check how to stay connected on the road.</p>
+      <a class="btn" href="{{ '/en/travel/' | relative_url }}">Explore the Travel Lab →</a>
+    {% else %}
+      <div class="tag">Reisen &amp; Konnektivität</div>
+      <h3>Bereit für dein nächstes Trainingslager?</h3>
+      <p>Plane deine Ausrüstung, bereite Wettkämpfe im Ausland vor und kümmere dich um mobiles Internet unterwegs.</p>
+      <a class="btn" href="{{ '/travel/' | relative_url }}">Zum Travel Lab →</a>
+    {% endif %}
+  </div>
+  {% include travel-simbye.html %}
+</div>

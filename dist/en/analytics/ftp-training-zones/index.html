@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Begin Jekyll SEO tag v2.9.1 -->
+<title>FTP training zones calculator | Endurance Lab 360</title>
+<meta name="generator" content="Jekyll v4.4.1" />
+<meta property="og:title" content="FTP training zones calculator" />
+<meta name="author" content="Stephan Jacobs" />
+<meta property="og:locale" content="en" />
+<meta name="description" content="Calculate FTP-based cycling power zones in watts using six percentage-based Coggan ranges." />
+<meta name="twitter:description" property="og:description" content="Calculate FTP-based cycling power zones in watts using six percentage-based Coggan ranges." />
+<link rel="canonical" href="http://localhost:4000/en/analytics/ftp-training-zones/" />
+<meta property="og:url" content="http://localhost:4000/en/analytics/ftp-training-zones/" />
+<meta property="og:site_name" content="Endurance Lab 360" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="FTP training zones calculator" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","author":{"@type":"Person","name":"Stephan Jacobs"},"description":"Calculate FTP-based cycling power zones in watts using six percentage-based Coggan ranges.","headline":"FTP training zones calculator","url":"http://localhost:4000/en/analytics/ftp-training-zones/"}</script>
+<!-- End Jekyll SEO tag -->
+
+<meta name="theme-color" content="#111a24">
+<meta name="partner-data" content="/assets/data/partners.json">
+
+<link rel="alternate" hreflang="de" href="http://localhost:4000/analytics/ftp-trainingszonen/">
+<link rel="alternate" hreflang="en" href="http://localhost:4000/en/analytics/ftp-training-zones/">
+
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/legal.css">
+<link rel="stylesheet" href="/assets/travel.css">
+
+<link rel="stylesheet" href="/assets/analytics.css">
+<script src="/assets/analytics.js" defer></script>
+
+
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<header class="header"><div class="wrap header-inner">
+  <a href="/en/" class="brand"><img src="/assets/img/favicon.svg" alt="" width="34" height="34"><span>ENDURANCE LAB<em>360</em></span></a>
+  <nav class="nav" id="nav" aria-label="Main menu">
+  
+    <a href="/en/#training">Training Lab</a><a href="/en/analytics/" aria-current="true">Analytics Lab</a><a href="/en/#gear">Gear Lab</a><a href="/en/travel/">Travel Lab</a><a href="/en/#ai">AI Lab</a><a href="/en/#journey">My Journey</a>
+  
+  </nav>
+  <div class="lang" aria-label="Language">
+    <a href="/analytics/ftp-trainingszonen/" lang="de" hreflang="de">DE</a>
+    <a href="/en/analytics/ftp-training-zones/" lang="en" hreflang="en" aria-current="page">EN</a>
+  </div>
+  <button class="menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav">☰</button>
+</div></header>
+<main id="main">
+<section class="lab-tool-heading"><div class="wrap"><a class="lab-back" href="/en/analytics/">← All calculators</a><div class="eyebrow">ANALYTICS LAB · CYCLING</div><h1>FTP training zones calculator</h1><p>Calculate six power-based reference ranges from your known FTP.</p></div></section>
+<div class="wrap lab-tool-body"><form class="lab-calculator" data-calculator="zones" data-lang="en" novalidate><h2>Your inputs</h2><p class="lab-sub">Change the example values — the result updates automatically.</p><div class="lab-form-grid"><div class="lab-field full"><label for="ftp">Known FTP (W)</label><input id="ftp" name="ftp" type="number" value="240" min="20" max="1500" step="1" required inputmode="decimal"></div></div><p class="lab-status" data-message hidden role="status"></p><div class="lab-result" aria-live="polite" aria-atomic="true"><div class="lab-result-label">FTP used for calculation</div><div class="lab-number"><strong data-output="main">—</strong><span class="unit">W</span></div><table class="lab-data-table"><thead><tr><th scope="col">Zone</th><th scope="col">% FTP</th><th scope="col">Watt</th></tr></thead><tbody><tr><td><span class="lab-zone-dot" style="background:#8a9ba8"></span>Z1 Active recovery</td><td>≤55%</td><td data-output="zone0">—</td></tr><tr><td><span class="lab-zone-dot" style="background:#65b7c5"></span>Z2 Endurance</td><td>>55–75%</td><td data-output="zone1">—</td></tr><tr><td><span class="lab-zone-dot" style="background:#91cf80"></span>Z3 Tempo</td><td>>75–90%</td><td data-output="zone2">—</td></tr><tr><td><span class="lab-zone-dot" style="background:#c6f452"></span>Z4 Threshold</td><td>>90–105%</td><td data-output="zone3">—</td></tr><tr><td><span class="lab-zone-dot" style="background:#f8bf71"></span>Z5 VO₂max</td><td>>105–120%</td><td data-output="zone4">—</td></tr><tr><td><span class="lab-zone-dot" style="background:#f1817c"></span>Z6 Anaerobic</td><td>>120–150%</td><td data-output="zone5">—</td></tr></tbody></table><p class="lab-note">From <strong data-output="above">—</strong> power exceeds 150% FTP. This is not a calculated zone 7.</p></div><div class="lab-actions"><p>Example values. Calculated locally in your browser, without saving or transmitting calculator inputs.</p><button class="lab-reset" type="reset">Reset</button></div><noscript><p>Please enable JavaScript to use the interactive calculator.</p></noscript></form><aside class="lab-side"><section class="lab-info"><h2>How it works</h2><p>The six percentage ranges are based on the Coggan power zone model. Boundaries are rounded down to whole watts; the next range starts one watt higher.</p><div class="lab-formula">Zone boundary = FTP × ratio</div><h3>Worked example</h3><p>At 240 W FTP, Z2 ends at 180 W (75%).</p><p>Model: <a href="https://www.trainingpeaks.com/blog/power-training-levels/">Andrew Coggan / TrainingPeaks</a>.</p></section><section class="lab-info"><h2>What to keep in mind</h2><p>Zones are reference ranges, not personalised intensity prescriptions. Zone 7 (neuromuscular power) is not reliably expressed as a fixed FTP percentage.</p></section></aside></div>
+<section class="wrap lab-related"><h2>More calculators</h2><div class="lab-grid"><article class="lab-card"><span class="lab-icon" aria-hidden="true">W</span><div class="tag">CYCLING</div><h3>FTP calculator</h3><p>Estimate your functional threshold power from an existing 20-minute power result.</p><a class="lab-card-link" href="/en/analytics/ftp-calculator/">Open calculator <span aria-hidden="true">→</span></a></article><article class="lab-card"><span class="lab-icon" aria-hidden="true">W/kg</span><div class="tag">CYCLING</div><h3>Watts per kg calculator</h3><p>Put your FTP in relation to your body mass and compare your own power figures.</p><a class="lab-card-link" href="/en/analytics/watts-per-kg-calculator/">Open calculator <span aria-hidden="true">→</span></a></article><article class="lab-card"><span class="lab-icon" aria-hidden="true">S B R</span><div class="tag">TRIATHLON</div><h3>Triathlon finish time calculator</h3><p>Combine swim pace, bike speed, run pace and both transitions into a calculated finish time.</p><a class="lab-card-link" href="/en/analytics/triathlon-finish-time-calculator/">Open calculator <span aria-hidden="true">→</span></a></article></div></section>
+
+</main>
+
+
+  <footer class="footer">
+  <div class="wrap">
+    <div class="footer-content">
+      <div>
+        <a href="/en/" class="brand">
+          <img src="/assets/img/favicon.svg" alt="" width="34" height="34">
+          <span>ENDURANCE LAB<em>360</em></span>
+        </a>
+        
+          <p>Where endurance meets analytics. · endurancelab360.de</p>
+        
+      </div>
+      
+        <nav class="footer-legal" aria-label="Legal information">
+          <a href="/en/legal-notice/">Legal notice</a>
+          <a href="/en/privacy-policy/">Privacy policy</a>
+               <a href="/en/affiliate-disclosure/">Affiliate disclosure</a>
+        </nav>
+      
+    </div>
+    <div class="copyright">© 2027 Endurance Lab 360</div>
+  </div>
+</footer>
+
+<script src="/assets/app.js" defer></script>
+
+</body>
+</html>
